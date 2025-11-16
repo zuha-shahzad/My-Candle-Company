@@ -1,0 +1,390 @@
+/* Basic color scheme */
+:root {
+    --brown: #8B7355;
+    --light-brown: #D4C5B9;
+    --cream: #FAF8F5;
+    --dark-text: #333;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: var(--cream);
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    background-color: var(--brown);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    margin-bottom: 15px;
+    font-size: 2em;
+}
+
+/* Navigation */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+}
+
+/* Interactive Component 1: Nav hover color change */
+.nav a:hover {
+    background-color: var(--light-brown);
+    border-radius: 5px;
+}
+
+.nav a:focus {
+    outline: 2px solid white;
+}
+
+/* Main Grid Layout */
+.main-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: var(--light-brown);
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: var(--dark-text);
+}
+
+.hero p {
+    color: var(--dark-text);
+}
+
+/* Interactive Component 2: Hero background change on hover */
+.hero:hover {
+    background-color: #c4b5a9;
+}
+
+/* Products Section */
+.products {
+    margin-bottom: 40px;
+}
+
+.products h2 {
+    text-align: center;
+    color: var(--brown);
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+/* Product Grid using CSS Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Interactive Component 3: Card border on hover */
+.product-card:hover {
+    border: 3px solid var(--brown);
+}
+
+.product-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.product-card h3 {
+    margin: 10px 0;
+    color: var(--brown);
+    font-size: 1.3em;
+}
+
+.product-card p {
+    color: var(--dark-text);
+    font-size: 0.95em;
+    line-height: 1.5;
+}
+
+/* About Section */
+.about {
+    background-color: #e8ddd3;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.about h2 {
+    color: var(--brown);
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+.about p {
+    color: var(--dark-text);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Order Form Section */
+.order-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 30px;
+}
+
+.order-form h2 {
+    color: var(--brown);
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+/* Form Styling */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--dark-text);
+}
+
+/* Text inputs */
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: var(--brown);
+    outline: none;
+}
+
+/* Fieldset */
+fieldset {
+    border: 2px solid var(--light-brown);
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 15px;
+    background-color: #f9f9f9;
+}
+
+legend {
+    color: var(--brown);
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Checkbox styling */
+fieldset label {
+    display: block;
+    margin: 10px 0;
+    font-weight: normal;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Radio button styling */
+input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Select dropdown */
+select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+select:focus {
+    border-color: var(--brown);
+    outline: none;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+    margin-top: 5px;
+}
+
+textarea:focus {
+    border-color: var(--brown);
+    outline: none;
+}
+
+/* Submit button */
+button[type="submit"] {
+    width: 100%;
+    background-color: var(--brown);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #6d5a43;
+}
+
+button[type="submit"]:focus {
+    outline: 3px solid var(--light-brown);
+}
+
+/* Accordion Section */
+.accordion {
+    background-color: var(--light-brown);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+details summary {
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--brown);
+    padding: 10px;
+}
+
+details summary:hover {
+    color: #6d5a43;
+}
+
+details summary:focus {
+    outline: 2px solid var(--brown);
+}
+
+details p {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 5px;
+    color: var(--dark-text);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--brown);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive Design - Tablet */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .product-card img {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+/* Responsive Design - Mobile */
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 1.5em;
+    }
+    
+    .hero h2 {
+        font-size: 1.5em;
+    }
+    
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .product-card img {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .order-form {
+        padding: 20px;
+    }
+    
+    .main-grid {
+        padding: 10px;
+    }
+}

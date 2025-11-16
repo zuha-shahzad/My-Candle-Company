@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Candle Company</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="header">
+        <h1>The Candle Company</h1>
+        <nav class="nav">
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#order">Order</a>
+        </nav>
+    </header>
+
+    <main class="main-grid">
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <h2>Serenity in Every Flame</h2>
+            <p>Hand‑poured candles designed to calm your mind and lift your senses.</p>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section id="products" class="products">
+            <h2>Our Candle Collection</h2>
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <img src="https://images.pexels.com/photos/1059979/pexels-photo-1059979.jpeg" alt="Ocean Breeze Candle" />
+                    <h3>Ocean Breeze</h3>
+                    <p>A cool, refreshing scent inspired by gentle sea winds.</p>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.pexels.com/photos/7683632/pexels-photo-7683632.jpeg" alt="Jasmine Musk Candle" />
+                    <h3>Jasmine Musk</h3>
+                    <p>Soft floral notes blended with warm, earthy musk.</p>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc" alt="Pure Citrus Candle" />
+                    <h3>Pure Citrus</h3>
+                    <p>Bright, energizing aroma with natural citrus zest.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about">
+            <h2>About Us</h2>
+            <p>We craft premium soy‑based candles infused with natural essential oils. Our goal is to bring serenity and fragrance into your home through mindful craftsmanship.</p>
+        </section>
+
+        <!-- ORDER FORM -->
+        <section id="order" class="order-form">
+            <h2>Place an Order</h2>
+            <form>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required />
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+
+                <fieldset>
+                    <legend>Select Candle Scents (Choose any)</legend>
+                    <label><input type="checkbox" name="scents" value="ocean" /> Ocean Breeze</label>
+                    <label><input type="checkbox" name="scents" value="jasmine" /> Jasmine Musk</label>
+                    <label><input type="checkbox" name="scents" value="citrus" /> Pure Citrus</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Choose Size</legend>
+                    <label><input type="radio" name="size" value="small" required /> Small</label>
+                    <label><input type="radio" name="size" value="medium" /> Medium</label>
+                    <label><input type="radio" name="size" value="large" /> Large</label>
+                </fieldset>
+
+                <label for="quantity">Quantity</label>
+                <select id="quantity" name="quantity">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                </select>
+
+                <label for="notes">Additional Notes</label>
+                <textarea id="notes" name="notes" rows="4"></textarea>
+
+                <button type="submit">Submit Order</button>
+            </form>
+        </section>
+
+        <!-- ACCORDION SECTION -->
+        <section class="accordion">
+            <details>
+                <summary>Read More About Our Craft</summary>
+                <p>Each candle is hand-poured using natural soy wax, cotton wicks, and clean essential oils. We focus on sustainable production and calming aromatherapy experiences.</p>
+            </details>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 The Candle Company — Crafted with Calm.</p>
+    </footer>
+</body>
+</html>
